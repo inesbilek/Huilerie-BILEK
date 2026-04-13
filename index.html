@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huilerie BILEK | Excellence de l'Olive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-stone-50 via-amber-50 to-green-50 text-stone-900 scroll-smooth">
+    <!-- Top Lang Bar -->
+    <nav class="bg-gradient-to-r from-stone-900 to-stone-800 text-white py-2 border-b border-yellow-600/30 sticky top-0 z-[70]">
+        <div class="max-w-7xl mx-auto px-4 flex justify-center md:justify-end items-center gap-4 font-bold text-[11px] tracking-widest">
+            <a href="ar/index.html" class="hover:text-yellow-400 transition hover:scale-110 transform">العربية</a>
+            <span class="text-stone-500">•</span>
+            <a href="#" class="text-yellow-400 font-bold">FRANÇAIS</a>
+            <span class="text-stone-500">•</span>
+            <a href="en/index.html" class="hover:text-yellow-400 transition hover:scale-110 transform">ENGLISH</a>
+        </div>
+    </nav>
+
+    <!-- Main Navigation -->
+    <nav class="sticky top-11 z-50 bg-white/95 backdrop-blur-xl border-b border-yellow-200/50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between h-20 items-center">
+            <div class="text-3xl font-bold bg-gradient-to-r from-green-700 via-green-600 to-yellow-600 bg-clip-text text-transparent">
+                HUILERIE <span class="text-yellow-600">BILEK</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-2 text-xs font-bold uppercase tracking-widest">
+                <a href="#accueil" class="px-4 py-2 hover:bg-yellow-100 rounded-lg transition">Accueil</a>
+                <a href="#about" class="px-4 py-2 hover:bg-yellow-100 rounded-lg transition">À Propos</a>
+                <a href="#produits" class="px-4 py-2 hover:bg-yellow-100 rounded-lg transition">Produits</a>
+                <a href="#contact" class="bg-gradient-to-r from-green-700 to-yellow-600 text-white px-6 py-2 rounded-full hover:shadow-lg transition">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden p-2 text-2xl text-green-700">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-yellow-200/30 py-4 px-4 space-y-2 animate-in">
+            <a href="#accueil" class="block px-4 py-2 hover:bg-yellow-100 rounded-lg transition">Accueil</a>
+            <a href="#about" class="block px-4 py-2 hover:bg-yellow-100 rounded-lg transition">À Propos</a>
+            <a href="#produits" class="block px-4 py-2 hover:bg-yellow-100 rounded-lg transition">Produits</a>
+            <a href="#contact" class="block w-full bg-gradient-to-r from-green-700 to-yellow-600 text-white px-6 py-2 rounded-lg text-center transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Parallax -->
+    <section id="accueil" class="relative min-h-screen flex items-center justify-center text-white overflow-hidden pt-10">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/50 to-black/60 z-10"></div>
+            <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=2000"
+                 class="w-full h-full object-cover parallax" id="heroImg">
+        </div>
+        <div class="relative z-20 px-4 text-center max-w-4xl mx-auto">
+            <div class="mb-6 inline-block">
+                <span class="px-4 py-2 bg-yellow-500/30 text-yellow-100 rounded-full text-sm font-bold backdrop-blur-md border border-yellow-400/50">✨ Excellence depuis 2013</span>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-serif font-bold mb-6 leading-tight drop-shadow-xl animate-fade-in">
+                La pureté dans <span class="text-transparent bg-gradient-to-r from-yellow-300 to-yellow-100 bg-clip-text">chaque goutte</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-stone-100 drop-shadow-lg">L'excellence de l'olive algérienne, pressée à froid avec tradition et modernité</p>
+            <div class="flex gap-4 justify-center flex-col sm:flex-row">
+                <a href="#produits" class="px-8 py-4 bg-gradient-to-r from-green-600 to-yellow-600 text-white rounded-full font-bold hover:shadow-2xl transition transform hover:scale-105 inline-block">
+                    Découvrir nos Produits
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-white/20 text-white rounded-full font-bold hover:bg-white/30 transition backdrop-blur-sm border border-white/30 inline-block">
+                    Nous Contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gradient-to-br from-white via-green-50 to-amber-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-serif font-bold mb-4 text-green-900">Notre Histoire</h2>
+                <p class="text-xl text-stone-600 max-w-2xl mx-auto">Depuis 2013, nous cultivons l'excellence de l'olive algérienne</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="group p-8 bg-white rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+                    <div class="text-5xl mb-4"><i class="fas fa-leaf text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold mb-3 text-green-900">100% Naturel</h3>
+                    <p class="text-stone-600">Aucun additif, aucun produit chimique. Pureté garantie à chaque pressage</p>
+                </div>
+                <div class="group p-8 bg-white rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+                    <div class="text-5xl mb-4"><i class="fas fa-snowflake text-blue-600"></i></div>
+                    <h3 class="text-2xl font-bold mb-3 text-green-900">Froid Pressé</h3>
+                    <p class="text-stone-600">Extraction à température contrôlée pour conserver tous les nutriments</p>
+                </div>
+                <div class="group p-8 bg-white rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:scale-105">
+                    <div class="text-5xl mb-4"><i class="fas fa-award text-yellow-600"></i></div>
+                    <h3 class="text-2xl font-bold mb-3 text-green-900">Qualité Certifiée</h3>
+                    <p class="text-stone-600">Certifications internationales et normes algériennes les plus strictes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produits" class="py-24 bg-gradient-to-br from-stone-50 via-amber-50 to-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-serif font-bold mb-4 text-green-900">Nos Produits</h2>
+                <p class="text-xl text-stone-600 max-w-2xl mx-auto">Gamme complète d'huiles d'excellences pour vos besoins</p>
+            </div>
+
+            <div class="grid md:grid-cols-1 max-w-2xl mx-auto gap-8">
+                <!-- Unique Product -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:scale-105 group border-2 border-yellow-400">
+                    <div class="h-80 bg-gradient-to-br from-amber-300 to-orange-300 relative overflow-hidden flex items-center justify-center">
+                        <div class="text-9xl opacity-20 group-hover:scale-110 transition"><i class="fas fa-crown text-yellow-700"></i></div>
+                        <div class="absolute top-4 right-4 bg-yellow-500 text-white px-3 py-1 rounded-full text-sm font-bold">Notre Produit</div>
+                        <div class="absolute inset-0 bg-black/5 group-hover:bg-black/0 transition"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-green-900">Huile d'Olive Extra Vierge</h3>
+                        <p class="text-stone-600 mb-4">100% naturelle | Pressée à froid | Qualité garantie</p>
+                        <p class="text-4xl font-bold text-green-700 mb-4">1000 DA <span class="text-lg text-stone-600">/L</span></p>
+                        <p class="text-stone-600">Huile d'Olive Extra Vierge</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <p class="text-stone-600 mb-6">Pour toute information, veuillez nous contacter</p>
+                <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-green-700 to-yellow-600 text-white rounded-full font-bold hover:shadow-2xl transition transform hover:scale-105 inline-block">
+                    Nous Contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-gradient-to-r from-green-900 via-green-800 to-yellow-700">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 text-white text-center">
+                <div>
+                    <div class="text-5xl font-bold mb-2">10+</div>
+                    <p class="text-green-100">Ans d'Expérience</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">50k+</div>
+                    <p class="text-green-100">Clients Satisfaits</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">100%</div>
+                    <p class="text-green-100">Garantie Qualité</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gradient-to-br from-white via-stone-50 to-amber-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-serif font-bold mb-4 text-green-900">Contactez-nous</h2>
+                <p class="text-xl text-stone-600">Nous sommes là pour répondre à vos questions</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition">
+                    <div class="text-4xl mb-4 text-green-600"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-green-900">Adresse</h3>
+                    <p class="text-stone-600">Tizi Ouzou<br>Algérie</p>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition">
+                    <div class="text-4xl mb-4 text-yellow-600"><i class="fas fa-phone"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-green-900">Téléphone</h3>
+                    <p class="text-stone-600">0770653214</p>
+                    <p class="text-sm text-stone-500 mt-2">Du lundi au samedi<br>9h00 - 18h00</p>
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition">
+                    <div class="text-4xl mb-4 text-green-600"><i class="fas fa-envelope"></i></div>
+                    <h3 class="text-xl font-bold mb-2 text-green-900">Email</h3>
+                    <p class="text-stone-600">bilekcontact@gmail.com</p>
+                    <p class="text-sm text-stone-500 mt-2">Réponse en 24h</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div class="h-[500px] rounded-2xl overflow-hidden shadow-xl border-2 border-yellow-200/50">
+                    <iframe src="https://www.google.com/maps/place/Huilerie+BILEK/@36.6836747,4.1040043,17z/data=!3m1!4b1!4m6!3m5!1s0x128db7882726b481:0xd5c9b54831434fe1!8m2!3d36.6836747!4d4.1040043!16s%2Fg%2F11nc343dk6?hl=fr&entry=ttu&g_ep=EgoyMDI2MDQwOC4wIKXMDSoASAFQAw%3D%3D" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold mb-6 text-green-900">Nous Contacter Rapidement</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Votre Nom" class="w-full px-4 py-3 bg-white border-2 border-yellow-200 rounded-lg focus:outline-none focus:border-yellow-500 transition">
+                        <input type="email" placeholder="Votre Email" class="w-full px-4 py-3 bg-white border-2 border-yellow-200 rounded-lg focus:outline-none focus:border-yellow-500 transition">
+                        <textarea placeholder="Votre Message" rows="4" class="w-full px-4 py-3 bg-white border-2 border-yellow-200 rounded-lg focus:outline-none focus:border-yellow-500 transition"></textarea>
+                        <button type="submit" class="w-full py-4 bg-gradient-to-r from-green-700 to-yellow-600 text-white rounded-lg font-bold hover:shadow-lg transition transform hover:scale-105">
+                            Envoyer le Message
+                        </button>
+                    </form>
+                    <div class="mt-8 p-6 bg-gradient-to-r from-green-50 to-yellow-50 rounded-lg border-l-4 border-green-600">
+                        <p class="mb-4 text-stone-700 font-semibold">Contactez-nous :</p>
+                        <p class="text-stone-600">Téléphone: 0770653214</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-stone-900 to-green-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-yellow-400">HUILERIE BILEK</h3>
+                    <p class="text-stone-300">Excellence et qualité</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-yellow-400">Navigation</h4>
+                    <ul class="space-y-2 text-stone-300">
+                        <li><a href="#accueil" class="hover:text-yellow-400 transition">Accueil</a></li>
+                        <li><a href="#about" class="hover:text-yellow-400 transition">À Propos</a></li>
+                        <li><a href="#produits" class="hover:text-yellow-400 transition">Produits</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-yellow-400">Support</h4>
+                    <ul class="space-y-2 text-stone-300">
+                        <li><a href="#contact" class="hover:text-yellow-400 transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-stone-700 pt-8 text-center text-stone-400">
+                <p>&copy; 2026 Huilerie BILEK. Tous droits réservés.</p>
+                <p class="mt-2 text-sm text-stone-500">Ce site a été fait par Ines Bilek</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
